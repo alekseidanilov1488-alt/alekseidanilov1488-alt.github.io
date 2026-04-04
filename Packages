@@ -15,6 +15,6 @@ Size: 587678
 md5: 51b3398d67bc3b861642c1eff23f9e42
 sha1: 0312d429110829359f7443adbfbb27cb1f9419d5
 sha256: ff4eb2a1e4453051e52ba56a71c3d4f56d00c1e83095653647a7a4f49b4c3b1f
-Depiction: jolshin.github.io/cydia-repo//depictions/web/?p=openssh
-SileoDepiction: jolshin.github.io/cydia-repo//depictions/native/openssh/depiction.json
+Depiction: jolshin.github.io/cydia-repo/depictions/web/?p=openssh
+SileoDepiction: jolshin.github.io/cydia-repo/depictions/native/openssh/depiction.json
 
