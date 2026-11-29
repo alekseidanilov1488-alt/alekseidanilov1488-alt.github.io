@@ -1,5 +1,5 @@
-Origin: cydia-repo
-Label: cydia-repo
+Origin: Checkmate Repo
+Label: Checkmate Repo
 Suite: stable
 Version: 1.0.0
 Codename: tangelo
@@ -7,14 +7,14 @@ Architectures: iphoneos-arm64
 Components: main
 Description: amogus
 MD5Sum:
- 4fbeaddc46d83b8ba88a9f5d85082267 13158 Packages
- c545f3270b083f8cbf725f1f50750683 4579 Packages.gz
- 3ad3e98b3225ee58965b2b2aa5dc718a 4630 Packages.bz2
+ 724dd5c2c264c3395e8fc47878e1c95a 14177 Packages
+ eb69a438f0e1d3bcc93abef4c3ded368 4976 Packages.gz
+ 55d3ad6cecea678ae0ae62b1413cdd05 4955 Packages.bz2
 SHA1:
- 36239014209ab067a55ab3d0d80d041c2e6d3333 13158 Packages
- d8b106fba1ba24d2c0a12e38cf3d93369ebe64a0 4579 Packages.gz
- cbbaeedee8eef1a0a02c612be5bf28d52aba879a 4630 Packages.bz2
+ 60eb4f8f2df15caaee2a62979a88bff79d43eda2 14177 Packages
+ 21319a8de008d03eade506945c8d85f5a8e6e75d 4976 Packages.gz
+ 7ca959bcb945bc14b9362fe6935cf951c028e464 4955 Packages.bz2
 SHA256:
- 5b4107c41438b267bd7f387f27a5583be861ea7e64a34f6e5c71f850e31c5c46 13158 Packages
- 08a085fd00cccb7d1817b67b1d1f4831798e644e5b7c2652682e014c961d1830 4579 Packages.gz
- 9de512779ebd8b57cc24bf1c340e8b03e09eed6fa576a68ba6728fab69bae50d 4630 Packages.bz2
+ d0ef0721f947f9826bea3c20116a41c67e20879b3c592caa46fbf7ba49381d65 14177 Packages
+ 0911e6c511fa2f6810f43e77cff9f8906128abce9e45e331e72af9a6a9bd23db 4976 Packages.gz
+ f685121a84bb2025a0dab3d25ea529fa6edbea3d9eebe6cff071bc8c6432cf35 4955 Packages.bz2

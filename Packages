@@ -1,3 +1,21 @@
+Package: com.aronsz26.lockscreenrestore
+Version: 1.9.7
+Architecture: iphoneos-arm64
+Maintainer: aronsz26
+Installed-Size: 768
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+Filename: ./debians/com.aronsz26.lockscreenrestore_1.9.7_iphoneos-arm64.deb
+Size: 135086
+MD5sum: 39f3e08f01499e0756fd13ef451d6bb8
+SHA1: 63b4ee2fea441d2bea12152303a27b770dedee89
+SHA256: b1fa810b218feab279b13f83c26507602eb4afe972b77a07b422b7521cde3e1c
+Section: Tweaks
+Description: iOS 15 style lock screen on iOS 16: clock, date, padlock, Focus pill, notifications from the top, iOS 15 music player, unlock animation, iOS 15 icon label shadows, live and dynamic wallpapers and the iOS 15 Settings > Wallpaper page with wallpaper downloads. Each part can be switched off in Settings.
+Author: aronsz26
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+Name: LockScreenRestore
+Sileodepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+
 Package: com.binksalex.littlexs
 Version: 2.1.0
 Architecture: iphoneos-arm
@@ -123,6 +141,20 @@ Package: com.ivintagelover.locktime26
 Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: iVintageLover
+Filename: ./debians/com.ivintagelover.locktime26_1.0_iphoneos-arm 2.deb
+Size: 6844156
+MD5sum: 68cbdcb53169cdad157d8807f349d9eb
+SHA1: 8a44f1d1db86c1b83f080958204babbad37b2e5c
+SHA256: a518cbcd8ec851f5f2af10aa21a96eae6209e52fcb3782d951d942e98a28876f
+Section: Tweaks
+Description: iOS 26 Lock Screen clock for older iDevices. Apply using Xen HTML. Supports iPhone, iPad and iPod touch running iOS 9.0 and later.
+Author: iVintageLover
+Name: LockTime26
+
+Package: com.ivintagelover.locktime26
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iVintageLover
 Filename: ./debians/com.ivintagelover.locktime26_1.0_iphoneos-arm.deb
 Size: 6844156
 MD5sum: 68cbdcb53169cdad157d8807f349d9eb
@@ -151,20 +183,6 @@ Moderndepiction: https://ivintagelover.github.io/depiction/native/com.ivintagelo
 Name: LockTime26
 Sileodepiction: https://ivintagelover.github.io/depiction/native/com.ivintagelover.locktime26.json
 Tags: compatible_min::ios4.0, compatible_max::ios15.8.7
-
-Package: com.ivintagelover.locktime26
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: iVintageLover
-Filename: ./debians/com.ivintagelover.locktime26_1.0_iphoneos-arm 2.deb
-Size: 6844156
-MD5sum: 68cbdcb53169cdad157d8807f349d9eb
-SHA1: 8a44f1d1db86c1b83f080958204babbad37b2e5c
-SHA256: a518cbcd8ec851f5f2af10aa21a96eae6209e52fcb3782d951d942e98a28876f
-Section: Tweaks
-Description: iOS 26 Lock Screen clock for older iDevices. Apply using Xen HTML. Supports iPhone, iPad and iPod touch running iOS 9.0 and later.
-Author: iVintageLover
-Name: LockTime26
 
 Package: com.julioverne.gravity
 Version: 0.7
