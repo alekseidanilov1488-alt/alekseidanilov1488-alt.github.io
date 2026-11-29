@@ -1,0 +1,57 @@
+name: Update APT Repo
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'debians/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dpkg-dev
+        run: sudo apt-get update && sudo apt-get install -y dpkg-dev
+
+      - name: Generate Packages & Release
+        run: |
+          dpkg-scanpackages -m ./debians /dev/null > Packages
+          gzip -c -f Packages > Packages.gz
+          bzip2 -c -f Packages > Packages.bz2
+
+          cat <<EOF > Release
+          Origin: cydia-repo
+          Label: cydia-repo
+          Suite: stable
+          Version: 1.0.0
+          Codename: tangelo
+          Architectures: iphoneos-arm64
+          Components: main
+          Description: amogus
+          MD5Sum:
+           $(md5sum Packages | awk '{print $1}') $(wc -c < Packages) Packages
+           $(md5sum Packages.gz | awk '{print $1}') $(wc -c < Packages.gz) Packages.gz
+           $(md5sum Packages.bz2 | awk '{print $1}') $(wc -c < Packages.bz2) Packages.bz2
+          SHA1:
+           $(sha1sum Packages | awk '{print $1}') $(wc -c < Packages) Packages
+           $(sha1sum Packages.gz | awk '{print $1}') $(wc -c < Packages.gz) Packages.gz
+           $(sha1sum Packages.bz2 | awk '{print $1}') $(wc -c < Packages.bz2) Packages.bz2
+          SHA256:
+           $(sha256sum Packages | awk '{print $1}') $(wc -c < Packages) Packages
+           $(sha256sum Packages.gz | awk '{print $1}') $(wc -c < Packages.gz) Packages.gz
+           $(sha256sum Packages.bz2 | awk '{print $1}') $(wc -c < Packages.bz2) Packages.bz2
+          EOF
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          git add Packages Packages.gz Packages.bz2 Release
+          git commit -m "Update repo index" || exit 0
+          git push
