@@ -26,8 +26,8 @@ jobs:
           bzip2 -c -f Packages > Packages.bz2
 
           cat <<EOF > Release
-          Origin: cydia-repo
-          Label: cydia-repo
+          Origin: Checkmate Repo
+          Label: Checkmate Repo
           Suite: stable
           Version: 1.0.0
           Codename: tangelo
