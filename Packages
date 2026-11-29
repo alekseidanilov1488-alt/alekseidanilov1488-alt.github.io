@@ -141,20 +141,6 @@ Package: com.ivintagelover.locktime26
 Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: iVintageLover
-Filename: ./debians/com.ivintagelover.locktime26_1.0_iphoneos-arm 2.deb
-Size: 6844156
-MD5sum: 68cbdcb53169cdad157d8807f349d9eb
-SHA1: 8a44f1d1db86c1b83f080958204babbad37b2e5c
-SHA256: a518cbcd8ec851f5f2af10aa21a96eae6209e52fcb3782d951d942e98a28876f
-Section: Tweaks
-Description: iOS 26 Lock Screen clock for older iDevices. Apply using Xen HTML. Supports iPhone, iPad and iPod touch running iOS 9.0 and later.
-Author: iVintageLover
-Name: LockTime26
-
-Package: com.ivintagelover.locktime26
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: iVintageLover
 Filename: ./debians/com.ivintagelover.locktime26_1.0_iphoneos-arm.deb
 Size: 6844156
 MD5sum: 68cbdcb53169cdad157d8807f349d9eb
@@ -183,6 +169,20 @@ Moderndepiction: https://ivintagelover.github.io/depiction/native/com.ivintagelo
 Name: LockTime26
 Sileodepiction: https://ivintagelover.github.io/depiction/native/com.ivintagelover.locktime26.json
 Tags: compatible_min::ios4.0, compatible_max::ios15.8.7
+
+Package: com.ivintagelover.locktime26
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iVintageLover
+Filename: ./debians/com.ivintagelover.locktime26_1.0_iphoneos-arm 2.deb
+Size: 6844156
+MD5sum: 68cbdcb53169cdad157d8807f349d9eb
+SHA1: 8a44f1d1db86c1b83f080958204babbad37b2e5c
+SHA256: a518cbcd8ec851f5f2af10aa21a96eae6209e52fcb3782d951d942e98a28876f
+Section: Tweaks
+Description: iOS 26 Lock Screen clock for older iDevices. Apply using Xen HTML. Supports iPhone, iPad and iPod touch running iOS 9.0 and later.
+Author: iVintageLover
+Name: LockTime26
 
 Package: com.julioverne.gravity
 Version: 0.7
@@ -218,6 +218,24 @@ Description: iOS 16 Style Battery Indicator
 Author: MTAC
 Icon: file:///Library/Application Support/Ampere/ampere.png
 Name: Ampere
+
+Package: com.nightwind.rootless-patcher
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: Nightwind
+Installed-Size: 116
+Depends: odcctools, ldid
+Filename: ./debians/com.nightwind.rootless-patcher_0.0.1_iphoneos-arm64.deb
+Size: 23914
+MD5sum: 6e6ecca9bd8d6f6518c2b1cde85ed640
+SHA1: 8a09a5a62c0c9599ce517d3e20fc02be7a374886
+SHA256: 014204c7a1505739e2f84c2f70df04001956859b11dbf88fc64e009674a5b7bd
+Section: System
+Description: A CLI rootful to rootless patcher.
+ Utilizes a technique that does not require Xina-style symlinks.
+Tag: role::hacker
+Author: Nightwind and staturnz
+Name: rootless-patcher
 
 Package: com.rpetrich.powercuff
 Version: 0.1
