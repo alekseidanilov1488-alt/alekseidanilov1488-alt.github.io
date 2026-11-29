@@ -101,10 +101,10 @@
     <div class="badge">iOS 15 – 16.7 • arm64 (Rootless)</div>
     <p>Личный репозиторий с визуальными твиками, ретро-анимациями и темами для SnowBoard.</p>
     
-    <a href="sileo://source/https://github.io" class="btn btn-sileo">
+    <a id="sileoBtn" href="#" class="btn btn-sileo">
       Добавить в Sileo
     </a>
-    <a href="zbra://sources/add/https://github.io" class="btn btn-zebra">
+    <a id="zebraBtn" href="#" class="btn btn-zebra">
       Добавить в Zebra
     </a>
     <button onclick="copyUrl()" id="copyBtn" class="btn btn-copy">
@@ -115,8 +115,12 @@
   </div>
 
   <script>
+    const repoUrl = window.location.origin + window.location.pathname.replace(/index\.html$/, "");
+    document.getElementById("sileoBtn").href = "sileo://source/" + repoUrl;
+    document.getElementById("zebraBtn").href = "zbra://sources/add/" + repoUrl;
+
     function copyUrl() {
-      navigator.clipboard.writeText("https://github.io");
+      navigator.clipboard.writeText(repoUrl);
       const btn = document.getElementById("copyBtn");
       btn.innerText = "Скопировано! ✓";
       setTimeout(() => { btn.innerText = "Скопировать ссылку репозитория"; }, 2000);
